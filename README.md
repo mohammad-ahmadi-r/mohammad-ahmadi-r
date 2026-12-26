@@ -21,17 +21,22 @@
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [SwarmCD](https://github.com/mohammad-ahmadi-r/SwarmCD) | Deploys new images to Docker Swarm automatically through webhooks | Python, Flask, Docker |
-| [SMS Gateway](https://github.com/mohammad-ahmadi-r/smsgateway-microservice) | Sends SMS messages asynchronously as a microservice | Django, Celery, Docker |
-| [AWS Cognito with CDK](https://github.com/mohammad-ahmadi-r/aws-cognito) | Defines an Amazon Cognito user pool as code | Python, AWS CDK |
+| [Jenkins Automation](https://github.com/mohammad-ahmadi-r/ansible-jcasc) | Installs and configures Jenkins as code: plugins, users, credentials and pipeline jobs | Ansible, Jenkins, JCasC |
+| [AWS CDK Pipeline](https://github.com/mohammad-ahmadi-r/cdk-pipeline) | Defines WordPress on ECS Fargate with RDS, EFS and a load balancer, released through CodePipeline | Python, AWS CDK |
 
-**Open source:** contributor to [devopshobbies/terraform-templates](https://github.com/devopshobbies/terraform-templates), with fixes to the Docker and GitLab provider examples ([#59](https://github.com/devopshobbies/terraform-templates/pull/59), [#61](https://github.com/devopshobbies/terraform-templates/pull/61))
+## Open source
+
+**11 merged pull requests** in [devopshobbies](https://github.com/devopshobbies):
+
+- [ansible-templates](https://github.com/devopshobbies/ansible-templates/pulls?q=is%3Apr+author%3Amohammad-ahmadi-r): 8 pull requests that fix the Redis, RabbitMQ and Zabbix roles and add a rollback playbook and tests
+- [terraform-templates](https://github.com/devopshobbies/terraform-templates/pulls?q=is%3Apr+author%3Amohammad-ahmadi-r): 3 pull requests that fix the Docker and GitLab provider examples and add a deployment script
 
 ## Tools
 
 | Area | Tools |
 | --- | --- |
 | Containers | Kubernetes, Docker, Docker Swarm |
-| CI/CD and automation | GitLab CI, Ansible, Terraform, HashiCorp Consul, Bash |
+| CI/CD and automation | GitLab CI, Jenkins, GitHub Actions, Ansible, Terraform, HashiCorp Consul, Bash |
 | Cloud | AWS (Lambda, CDK), S3, Linux, VMware ESXi |
 | Monitoring and logging | Prometheus, Grafana, Loki, Telegraf, ELK Stack |
 | Databases and messaging | PostgreSQL, MongoDB, Elasticsearch, Redis, RabbitMQ |
